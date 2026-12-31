@@ -2,7 +2,7 @@
 
 ## Packaged Windows application
 
-The v1.0.0 private release contains a single-file Windows executable plus its third-party notices, license texts, and SHA-256 manifest. Download the complete Windows x64 release asset from the private GitHub release, extract it to a writable folder, and launch `SherifChemistryToolkitUltimatePlus.exe`. The executable is not signed. Verify the files against `SHA256SUMS.txt` before use or sharing.
+The v1.0.0 public Windows x64 release contains a single-file executable plus its third-party notices, license texts, and SHA-256 manifest. Download the ZIP from the [GitHub release](https://github.com/shrifamr/sherif-chemistry-toolkit-ultimate-plus/releases/tag/v1.0.0), extract it to a writable folder, and launch `SherifChemistryToolkitUltimatePlus.exe`. The executable is not signed. Verify the files against `SHA256SUMS.txt` before use or sharing.
 
 ## Run from source
 
