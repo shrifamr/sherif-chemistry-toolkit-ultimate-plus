@@ -2,7 +2,7 @@
 
 ## Current release
 
-v1.0.0 is a private Windows x64 release. The repository does not include an open-source license, and the project must remain private until the owner confirms rights to the editable source, recovered bytecode, icon, assets, and third-party materials and chooses a license. The private release is not permission to redistribute the project.
+v1.0.0 is a public Windows x64 source and executable release. The owner has confirmed rights to the editable source, recovered bytecode, icon, assets, and third-party materials. The repository has no open-source license; public visibility and release downloads do not grant reuse rights.
 
 ## Build and verify
 
@@ -11,12 +11,12 @@ v1.0.0 is a private Windows x64 release. The repository does not include an open
 3. Run `.\build_release.ps1`. It checks the interpreter and dependency versions, runs calculation tests, builds the GUI smoke check, compiles editable Python modules, builds the one-file executable, runs the packaged startup/close check, copies notices and license texts, and writes `dist/SHA256SUMS.txt`.
 4. Launch the exact executable from `dist` and complete the interactive checks in [Testing](TESTING.md).
 5. Review the archive and distribution contents for secrets, course files, unexpected dependencies, and incorrect license notices.
-6. Attach the complete `dist` contents to the private GitHub release. Keep the hash manifest beside the executable.
+6. Attach the complete `dist` contents to the GitHub release. Keep the hash manifest beside the executable.
 7. Update `CHANGELOG.md`, `SECURITY.md`, and `PROJECT_AUDIT.md` for each version.
 
 ## Public release gate
 
-Do not make this repository public or redistribute an executable until the owner has:
+Before publishing future releases, review the following:
 
 - Confirmed source, recovered bytecode, icon, and asset ownership and redistribution rights.
 - Selected a license and confirmed the attribution author.
