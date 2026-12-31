@@ -2,7 +2,7 @@
 
 An offline-first Tkinter desktop study toolkit for university and industrial chemistry coursework. The application combines editable specialty workspaces with preserved legacy screens. Calculations are deterministic and local; there is no active AI chatbot or cloud calculation service.
 
-> **Version 1.0.0.** This repository is public and has no open-source license. Rights to the recovered bytecode and assets have not been independently established; public visibility does not grant permission to reuse or redistribute them.
+> **Version 1.0.0.** This repository is currently private and has no open-source license. Rights to the recovered bytecode and assets have not been independently established.
 
 ## Key capabilities
 
