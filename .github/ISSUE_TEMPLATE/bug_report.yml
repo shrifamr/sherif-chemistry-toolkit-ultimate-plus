@@ -1,0 +1,61 @@
+name: Bug report
+description: Report a reproducible application or calculation problem.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include private course files, credentials, personal data, or vulnerability exploit details."
+  - type: input
+    id: version
+    attributes:
+      label: Application/build version
+      placeholder: "Shown in the release notes or build manifest"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Organic chemistry
+        - Analytical chemistry
+        - Petroleum chemistry
+        - Thermodynamics
+        - Kinetics
+        - Legacy chemistry page
+        - Course files/settings
+        - Packaging/startup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include calculator input values and units, but no sensitive data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result and basis
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result or error
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Checks already run
+      description: Add the exact test command and result if available.

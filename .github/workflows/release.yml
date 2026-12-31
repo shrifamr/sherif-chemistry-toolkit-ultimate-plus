@@ -1,0 +1,36 @@
+name: Manually prepare a Windows candidate
+
+on:
+  workflow_dispatch:
+    inputs:
+      candidate_label:
+        description: Human-readable local candidate label (for example, review-1)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build-candidate:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up pinned Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: 3.13.14
+          architecture: x64
+      - name: Run quality gates and build
+        shell: powershell
+        run: .\build_release.ps1
+      - name: Upload candidate for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.candidate_label }}-windows-x64
+          path: |
+            dist/
+          if-no-files-found: error
+          retention-days: 14

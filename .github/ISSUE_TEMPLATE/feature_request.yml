@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a study workflow or maintainability improvement.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach private course material or personal data. Scientific suggestions should include a source or derivation."
+  - type: textarea
+    id: need
+    attributes:
+      label: Student or educator need
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: science
+    attributes:
+      label: Equation, units, assumptions, and references
+      description: Required for calculation or scientific-content requests.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

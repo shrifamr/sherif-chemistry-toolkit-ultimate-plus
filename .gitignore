@@ -1,0 +1,20 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+_tmp_*.py
+*.rar
+
+# Runtime modules required by the legacy compatibility loader and PyInstaller.
+!sherif_chemistry_toolkit/__init__.pyc
+!sherif_chemistry_toolkit/chemistry_core.pyc
+!sherif_chemistry_toolkit/designers.pyc
+!sherif_chemistry_toolkit/main_window.pyc
+!sherif_chemistry_toolkit/periodic_table_data.pyc
+!sherif_chemistry_toolkit/theme.pyc
+!sherif_chemistry_toolkit/widgets.pyc

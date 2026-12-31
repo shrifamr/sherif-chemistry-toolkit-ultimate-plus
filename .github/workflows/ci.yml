@@ -1,0 +1,33 @@
+name: Windows validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up pinned Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: 3.13.14
+          architecture: x64
+      - name: Run tests, compile checks, and Windows build
+        shell: powershell
+        run: .\build_release.ps1
+      - name: Upload local build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SherifChemistryToolkitUltimatePlus-windows-x64
+          path: |
+            dist/
+          if-no-files-found: error
+          retention-days: 14
