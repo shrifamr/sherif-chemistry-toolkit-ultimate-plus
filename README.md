@@ -2,7 +2,7 @@
 
 An offline-first Tkinter desktop study toolkit for university and industrial chemistry coursework. The application combines editable specialty workspaces with preserved legacy screens. Calculations are deterministic and local; there is no active AI chatbot or cloud calculation service.
 
-> **Version 1.0.0 — private release.** This repository is private and has no open-source license. Rights to the recovered bytecode and assets have not been independently established, so do not make the repository public or redistribute the application until the owner confirms those rights and selects a license.
+> **Version 1.0.0.** This repository is public and has no open-source license. Rights to the recovered bytecode and assets have not been independently established; public visibility does not grant permission to reuse or redistribute them.
 
 ## Key capabilities
 
@@ -81,7 +81,7 @@ Calculations depend on the displayed model and input units. Most omit experiment
 
 ## Contributing, citation, and license
 
-Contribution and conduct guidance are provided locally in `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`. A license and `CITATION.cff` are intentionally not included because the original creator and redistribution rights are not verified. The project is therefore **not yet open-source release-ready**. See `docs/RELEASE_PROCESS.md` for ownership checks required before publication.
+Contribution and conduct guidance are provided locally in `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`. No open-source license or `CITATION.cff` is included. The project is therefore **not yet open-source release-ready**. See `docs/RELEASE_PROCESS.md` for ownership checks and release steps.
 
 ## Acknowledgments
 
